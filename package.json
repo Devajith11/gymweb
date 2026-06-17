@@ -1,0 +1,17 @@
+{
+  "name": "gym-routine-food-tracker",
+  "version": "1.0.0",
+  "description": "MERN app to track gym routines and log food data, featuring Google login",
+  "main": "backend/server.js",
+  "scripts": {
+    "install-backend": "npm install --prefix backend",
+    "install-frontend": "npm install --prefix frontend",
+    "install-all": "npm install && npm run install-backend && npm run install-frontend",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
